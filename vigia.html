@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'histoire de Vigia, par Pacifique ASSOCLE</title>
+<meta name="description" content="Comment Vigia lit 121 sources et n'en garde que l'essentiel : trois décisions, une démonstration de panne et ses limites.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="121 sources, une seule page">
+<meta property="og:description" content="L'histoire de Vigia : trois décisions derrière un logiciel de veille.">
+<link rel="canonical" href="https://pacifique.pages.dev/vigia">
+<meta property="og:url" content="https://pacifique.pages.dev/vigia">
+<meta property="og:image" content="https://pacifique.pages.dev/img/partage.jpg">
+<meta name="theme-color" content="#f0efec">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="histoire">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="barre verre" data-fond="clair">
+  <a class="barre-nom" href="/">Pacifique ASSOCLE</a>
+  <a class="retour" href="/#logiciels">Tous les logiciels</a>
+  <a class="barre-action" href="/?outil=Vigia#contact">Me contacter</a>
+</header>
+<main id="contenu">
+<section class="large h-ouverture">
+  <h1>121 sources, une seule page</h1>
+  <p>Bourses, concours, actualité, nouveautés de l'IA : tout suivre, c'est ouvrir des dizaines de sites chaque jour. J'ai construit Vigia pour qu'il les lise à ma place.</p>
+</section>
+<div class="h-image"><picture><source media="(max-width: 700px)" srcset="/img/vigia-m.webp" width="800" height="968"><img src="/img/vigia.webp" width="1600" height="1290" alt="Page du jour de Vigia : les dates limites sur une carte marine, puis les sujets importants résumés"></picture></div>
+
+<section class="large h-duo">
+  <div>
+    <h2 class="titre">Regrouper avant de demander à l'IA</h2>
+    <p>Quand une nouvelle sort, dix médias la racontent. Vigia rapproche d'abord les titres qui partagent les mêmes mots rares, sans IA. L'IA ne note ensuite que des groupes&nbsp;: elle travaille moins, et l'ensemble tient dans une offre gratuite.</p>
+    <p>J'ai réglé ce tri sur une vraie collecte de 955 articles.</p>
+  </div>
+  <div class="tri" data-range="non">
+    <ul aria-label="Titres d'exemple regroupés par sujet">
+      <li data-g="1">Bourses d'études en Chine : 20 places</li>
+      <li data-g="2">Un nouveau modèle d'IA est sorti</li>
+      <li data-g="1">Chine : 20 bourses pour les Béninois</li>
+      <li data-g="2">Ce que change ce nouveau modèle</li>
+      <li data-g="1">Étudier en Chine, les bourses ouvertes</li>
+    </ul>
+    <button type="button" class="bouton encre">Regrouper</button>
+    <p class="note">Titres inventés pour l'exemple.</p>
+  </div>
+</section>
+
+<section class="h-noir">
+  <div class="large h-duo">
+    <div class="avis" aria-hidden="true">
+      <p class="verre"><b>Date limite</b><span>Il reste 2 jours pour envoyer un dossier.</span></p>
+      <p class="verre"><b>Mot suivi</b><span>Un mot de votre liste vient d'apparaître.</span></p>
+      <p class="verre"><b>Sujet important</b><span>Quatre sources en parlent en même temps.</span></p>
+    </div>
+    <div>
+      <h2 class="titre">Savoir se taire</h2>
+      <p>Un outil de veille qui sonne sans arrêt finit coupé. J'ai donc fixé des limites&nbsp;: huit sujets au plus dans l'essentiel du jour, et trois alertes au plus par 24 heures.</p>
+      <p>Une alerte part seulement pour une date limite proche, un mot suivi ou un sujet important repris par quatre sources.</p>
+    </div>
+  </div>
+</section>
+
+<section class="large h-duo">
+  <div>
+    <h2 class="titre">Prévoir la panne</h2>
+    <p>Vigia demande d'abord à Groq. S'il ne répond pas, Gemini prend le relais. Si les deux sont en panne, rien n'est perdu&nbsp;: la collecte est gardée et la tournée suivante rattrape le retard.</p>
+    <p>Essayez&nbsp;: coupez une IA, puis les deux.</p>
+  </div>
+  <div class="panne">
+    <ol>
+      <li class="fait">121 sources lues</li>
+      <li class="ias"><button type="button" aria-pressed="true" data-ia="Groq">Groq<small></small></button><button type="button" aria-pressed="true" data-ia="Gemini">Gemini<small></small></button></li>
+      <li class="sortie"></li>
+    </ol>
+    <p class="etat" role="status"></p>
+    <p class="note">Démonstration simulée dans la page.</p>
+  </div>
+</section>
+
+<section class="large h-fin">
+  <h2 class="titre">Ce que ça donne</h2>
+  <p>Trois tournées par jour, sans mon ordinateur, et un résumé prévu à 8&nbsp;h sur Telegram. Le code passe 85 tests automatiques.</p>
+  <h3>Ce que Vigia ne fait pas</h3>
+  <p>Les résumés viennent d'une IA&nbsp;: il faut ouvrir la source avant de s'y fier, surtout pour une date limite. Deux sujets proches sont parfois regroupés à tort. Facebook, Instagram, X et Reddit ne sont pas suivis.</p>
+  <a class="lien" href="https://github.com/7Pacifique/vigia">Code source</a>
+</section>
+
+<section class="contact h-contact">
+  <div class="large">
+    <h2>Vous aussi, vous suivez trop de choses&nbsp;?</h2>
+    <a class="bouton plein" href="/?outil=Vigia#contact">Je veux un outil comme ça</a>
+    <p class="delai">Je réponds sous 24&nbsp;h.</p>
+  </div>
+</section>
+</main>
+<script src="/pages.js" defer></script>
+</body>
+</html>

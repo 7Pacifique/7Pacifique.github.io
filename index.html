@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pacifique ASSOCLE, AI Software Builder au Bénin</title>
+<meta name="description" content="Pacifique ASSOCLE construit avec l'IA des logiciels pour les entreprises et les entrepreneurs francophones : données, veille, outils de bureau, applications web.">
+<meta name="theme-color" content="#0b0a0a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Pacifique ASSOCLE, AI Software Builder">
+<meta property="og:description" content="Le logiciel qui manque à votre activité, construit avec l'IA.">
+<link rel="canonical" href="https://pacifique.pages.dev/">
+<meta property="og:url" content="https://pacifique.pages.dev/">
+<meta property="og:image" content="https://pacifique.pages.dev/img/partage.jpg">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="barre verre">
+  <a class="barre-nom" href="#accueil">Pacifique ASSOCLE</a>
+  <nav aria-label="Navigation principale">
+    <a href="#logiciels">Logiciels</a>
+    <a href="#methode">Méthode</a>
+    <a href="#apropos">À propos</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <p class="heure"><span>Bénin</span> <time id="heure"></time></p>
+  <a class="barre-action" href="#contact">Me contacter</a>
+  <button class="ouvrir-menu" type="button" aria-haspopup="dialog" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg></button>
+</header>
+
+<dialog class="menu" aria-label="Menu">
+  <button class="fermer-menu" type="button" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <nav aria-label="Menu du téléphone">
+    <a href="#logiciels">Logiciels</a>
+    <a href="#methode">Méthode</a>
+    <a href="#apropos">À propos</a>
+    <a href="#questions">Questions</a>
+    <a href="#contact">Me contacter</a>
+  </nav>
+</dialog>
+
+<main id="contenu">
+
+<section class="ouverture" id="accueil">
+  <div class="halo" aria-hidden="true"></div>
+  <div class="portrait">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/portrait-m.webp">
+      <img src="img/portrait.webp" width="1320" height="1260" alt="Portrait de Pacifique ASSOCLE" fetchpriority="high">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+  <div class="voile" aria-hidden="true"></div>
+  <h1 class="nom"><span class="nom-geant">Pacifique</span> <span class="nom-suite">ASSOCLE, AI Software Builder au Bénin</span></h1>
+  <div class="promesse">
+    <p>Je construis avec l'IA le logiciel qui manque à votre activité.</p>
+    <div class="actions">
+      <a class="bouton plein" href="#contact">Parler de votre projet</a>
+      <a class="bouton contour verre" href="#logiciels">Voir les logiciels</a>
+    </div>
+  </div>
+</section>
+
+<section class="constat" aria-label="Ce que je fais">
+  <p class="large mots">Des ventes à suivre, des messages à trier, des images à préparer. Quand un travail se répète, il mérite son logiciel. Je le construis avec vous, écran par écran.</p>
+</section>
+
+<section class="logiciels" id="logiciels" aria-labelledby="t-logiciels">
+  <h2 class="large titre" id="t-logiciels">Quatre logiciels, dont trois à essayer ici</h2>
+
+  <!-- SQLair -->
+  <article class="carte noire sqlair" aria-labelledby="t-sqlair">
+    <header>
+      <h3 id="t-sqlair">SQLair</h3>
+      <p>Posez une question à vos ventes, en français. SQLair répond par un chiffre ou un graphique. L'IA ne voit jamais le contenu de votre base.</p>
+    </header>
+    <div class="questions" role="group" aria-label="Choisissez une question">
+      <button type="button" data-q="mois" aria-pressed="true">Combien ai-je vendu chaque mois&nbsp;?</button>
+      <button type="button" data-q="clients" aria-pressed="false">Qui sont mes meilleurs clients&nbsp;?</button>
+      <button type="button" data-q="stock" aria-pressed="false">Que dois-je commander&nbsp;?</button>
+    </div>
+    <div class="reponse" aria-live="polite">
+      <p class="reponse-titre"></p>
+      <div class="reponse-corps"></div>
+    </div>
+    <details class="calcul">
+      <summary>Vérifier le calcul</summary>
+      <pre tabindex="0" aria-label="Requête SQL utilisée"><code></code></pre>
+    </details>
+    <footer>
+      <a class="bouton plein" data-outil="SQLair" href="#contact">Je veux un outil comme ça</a>
+      <a class="lien" href="https://github.com/7Pacifique/SQLair">Code source</a>
+      <p>Données d'exemple d'une entreprise fictive du Bénin.</p>
+    </footer>
+  </article>
+
+  <!-- Vigia -->
+  <article class="vigia" aria-labelledby="t-vigia">
+    <div class="vigia-scene">
+      <canvas aria-hidden="true"></canvas>
+      <p class="vigia-avant" aria-hidden="true">121 sources parlent en même temps.</p>
+      <div class="vigia-apres verre">
+        <h3 id="t-vigia">Vigia</h3>
+        <p>121 sources lues pour vous, l'essentiel sur une page. Et chaque matin, un résumé sur Telegram.</p>
+        <div class="sorties">
+          <a class="bouton plein" data-outil="Vigia" href="#contact">Je veux un outil comme ça</a>
+          <a class="lien" href="vigia.html">Lire son histoire</a>
+          <a class="lien" href="https://github.com/7Pacifique/vigia">Code source</a>
+        </div>
+      </div>
+      <picture class="vigia-page">
+        <source media="(max-width: 700px)" srcset="img/vigia-m.webp" width="800" height="968">
+        <img src="img/vigia.webp" width="1600" height="1290" loading="lazy" alt="Page du jour de Vigia : les dates limites placées sur une carte marine, puis les sujets importants résumés">
+      </picture>
+    </div>
+  </article>
+
+  <!-- StatClair -->
+  <article class="carte noire statclair" aria-labelledby="t-statclair">
+    <div class="comparer" style="--p:50%">
+      <img src="img/statut-net.webp" width="1080" height="660" loading="lazy" alt="Détail d'une affiche de boutique en qualité d'origine : le prix et les textes sont nets">
+      <img class="reduit" src="img/statut-reduit.webp" width="1080" height="660" loading="lazy" alt="Le même détail après une réduction simulée en 360&nbsp;×&nbsp;640 : le texte bave">
+      <span class="etiq verre gauche">Réduit en 360&nbsp;×&nbsp;640</span>
+      <span class="etiq verre droite">D'origine</span>
+      <span class="poignee verre" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Déplacer la limite entre l'image réduite et l'image d'origine">
+    </div>
+    <header class="verre">
+      <h3 id="t-statclair">StatClair</h3>
+      <div>
+        <p>Vos statuts WhatsApp sortent nets. WhatsApp réduit souvent les vidéos : StatClair prépare photos et vidéos dans un format qui passe sans être recompressé. Tout reste sur votre ordinateur.</p>
+        <div class="sorties">
+          <a class="bouton plein" data-outil="StatClair" href="#contact">Je veux un outil comme ça</a>
+          <a class="lien" href="https://github.com/7Pacifique/StatClair">Code source</a>
+        </div>
+        <p class="note">Affiche inventée, réduction simulée.</p>
+      </div>
+    </header>
+  </article>
+
+  <!-- PacifIA -->
+  <article class="carte noire pacifia" aria-labelledby="t-pacifia">
+    <header>
+      <h3 id="t-pacifia">PacifIA</h3>
+      <p>Dites « Fia », votre PC s'en occupe. Un assistant vocal pour Windows 11 qui reconnaît la voix sans connexion et demande avant de supprimer.</p>
+    </header>
+    <div class="bureau">
+      <div class="objet verre navigateur" data-etat="ferme" aria-hidden="true"><i></i><i></i><i></i><b>Firefox</b><span></span></div>
+      <div class="objet verre musique" data-etat="joue" aria-hidden="true"><b>Musique</b><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="objet fichier" data-etat="la" aria-hidden="true"><svg viewBox="0 0 48 60"><path d="M4 2h27l13 13v43H4z"/><path d="M31 2v13h13M13 27h22M13 36h22M13 45h13"/></svg><b>notes.txt</b></div>
+      <div class="fia">
+        <div class="orbe" aria-hidden="true"><div class="yeux"><i></i><i></i></div></div>
+        <p class="fia-dit" aria-live="polite">Oui ?</p>
+        <div class="confirmer" hidden><button type="button" data-rep="oui">Oui, supprime</button><button type="button" data-rep="non">Non, garde-le</button></div>
+      </div>
+    </div>
+    <div class="questions" role="group" aria-label="Donnez un ordre à Fia">
+      <button type="button" data-ordre="firefox">Fia, ouvre Firefox</button>
+      <button type="button" data-ordre="musique">Fia, mets la musique en pause</button>
+      <button type="button" data-ordre="notes">Fia, supprime notes.txt</button>
+    </div>
+    <footer>
+      <a class="bouton plein" data-outil="PacifIA" href="#contact">Je veux un outil comme ça</a>
+      <a class="lien" href="https://github.com/7Pacifique/PacifIA">Code source</a>
+      <p>Démonstration simulée dans la page.</p>
+    </footer>
+  </article>
+
+  <ul class="large autres" aria-label="Autres projets">
+    <li><a href="https://github.com/7Pacifique/veille-ia-auto"><strong>Veille IA auto</strong><span>Les actualités du jour résumées, mises en présentation et envoyées par e-mail.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+    <li><a href="https://github.com/7Pacifique/plateforme_encheres"><strong>Plateforme d'enchères</strong><span>Application de bureau, projet universitaire réalisé en binôme.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li>
+  </ul>
+</section>
+
+<section class="methode" id="methode" aria-labelledby="t-methode">
+  <div class="methode-scene large">
+    <div class="methode-texte">
+      <h2 class="titre" id="t-methode">De votre message au logiciel livré</h2>
+      <ol>
+        <li><h3>On cadre</h3><p>Vous m'expliquez le problème. Je pose mes questions en une fois et je vous dis ce qui est risqué ou inutile.</p></li>
+        <li><h3>Vous voyez avant</h3><p>Je vous montre les écrans avant la construction. Changer d'avis à ce stade ne coûte presque rien.</p></li>
+        <li><h3>Je construis</h3><p>Comptez 3 à 5 jours. Un écran à la fois&nbsp;: vous le testez sur votre téléphone, vous validez, je passe au suivant.</p></li>
+        <li><h3>Je vérifie, puis je livre</h3><p>Petits écrans, connexion lente, cas d'erreur : tout est testé avant l'ouverture au public.</p></li>
+      </ol>
+    </div>
+    <div class="chantier" data-etape="4" role="img" aria-label="Exemple fictif : un carnet de crédit de boutique passe du message au plan, puis à l'application terminée">
+      <div class="tel">
+        <div class="vue discussion">
+          <p class="recu">Mes clients prennent à crédit et je me perds dans mon cahier.</p>
+          <p class="envoye">Combien de clients ? Qui note les paiements ?</p>
+          <p class="recu">Une quarantaine. Moi et ma sœur.</p>
+          <p class="envoye">D'accord. Un carnet partagé, sur vos deux téléphones.</p>
+        </div>
+        <div class="vue plan"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="vue appli">
+          <p class="appli-titre">Mon carnet</p>
+          <p class="du"><span>On me doit</span><b>184&nbsp;500&nbsp;F</b></p>
+          <ul>
+            <li><span>Afi<small>depuis 3 jours</small></span><b>12&nbsp;000&nbsp;F</b></li>
+            <li><span>Koffi<small>depuis 8 jours</small></span><b>35&nbsp;500&nbsp;F</b></li>
+            <li><span>Sènami<small>depuis 12 jours</small></span><b>7&nbsp;000&nbsp;F</b></li>
+            <li><span>Rachidi<small>depuis 15 jours</small></span><b>50&nbsp;000&nbsp;F</b></li>
+          </ul>
+          <p class="noter">Noter un paiement</p>
+        </div>
+      </div>
+      <ul class="controles verres">
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4.5 4.5L19 7"/></svg>Petit écran</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4.5 4.5L19 7"/></svg>Connexion lente</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 13l4.5 4.5L19 7"/></svg>Erreurs de saisie</li>
+      </ul>
+      <p class="note">Exemple fictif</p>
+    </div>
+  </div>
+</section>
+
+<section class="apropos" id="apropos" aria-labelledby="t-apropos">
+  <div class="large">
+    <div>
+      <h2 class="titre" id="t-apropos">L'IA écrit le code, je réponds du résultat</h2>
+      <p>Je suis étudiant en informatique de gestion à l'Université de Parakou. Je conçois le produit, je dirige l'IA qui le code, et je le teste jusqu'à ce qu'il tienne.</p>
+      <p>Je viens aussi de la direction artistique. Un outil bien pensé doit donner envie de l'ouvrir.</p>
+    </div>
+    <div class="photo">
+      <img src="img/pacifique.webp" width="1100" height="1100" loading="lazy" alt="Pacifique ASSOCLE en chemise claire et cravate">
+      <img class="photo-lignes" data-src="img/pacifique-lignes.webp" width="900" height="900" alt="" aria-hidden="true">
+      <ul class="dock verre" aria-label="Mes outils">
+        <li style="--c:#d97757"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg><span>Claude Code</span></li>
+        <li style="--c:#3776ab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg><span>Python</span></li>
+        <li style="--c:#009688"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></svg><span>FastAPI</span></li>
+        <li style="--c:#000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg><span>Next.js</span></li>
+        <li style="--c:#3178c6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg><span>TypeScript</span></li>
+        <li style="--c:#23a566"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg><span>Supabase</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="questions" aria-labelledby="t-questions">
+  <div class="large">
+    <h2 class="titre" id="t-questions">Avant de m'écrire</h2>
+    <div class="faq-liste">
+      <details name="faq"><summary>Combien coûte un logiciel&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Cela dépend de ce qu'il doit faire. Décrivez-moi votre besoin&nbsp;: je vous donne un prix avant de commencer, et rien ne démarre sans votre accord.</p></details>
+      <details name="faq"><summary>En combien de temps est-il prêt&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Comptez 3 à 5 jours. Si votre demande est plus grande, je vous le dis avant de commencer.</p></details>
+      <details name="faq"><summary>Quand allez-vous me répondre&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Je réponds sous 24&nbsp;h, sur WhatsApp comme par e-mail.</p></details>
+      <details name="faq"><summary>Faut-il s'y connaître en informatique&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Non. Vous me racontez le problème avec vos mots. Je vous montre les écrans, vous me dites ce qui ne va pas.</p></details>
+      <details name="faq"><summary>Et si le résultat ne me plaît pas&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Vous voyez les écrans avant la construction, puis vous essayez chacun d'eux sur votre téléphone. On corrige au fur et à mesure, sans attendre la fin.</p></details>
+      <details name="faq"><summary>C'est l'IA qui fait tout&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Elle écrit le code. Moi, je décide ce qu'il faut construire, je vérifie chaque écran et je teste les cas d'erreur. C'est à moi que vous parlez, du début à la fin.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="t-contact">
+  <div class="relief" aria-hidden="true"></div>
+  <div class="large">
+    <h2 id="t-contact">Quel problème <span class="insecable">voulez-vous</span> régler&nbsp;?</h2>
+    <form id="demande" class="verre">
+      <fieldset>
+        <legend>Il me faut</legend>
+        <label><input type="radio" name="besoin" value="suivre mes ventes ou mon stock"><span>Suivre mes ventes</span></label>
+        <label><input type="radio" name="besoin" value="automatiser une tâche"><span>Automatiser une tâche</span></label>
+        <label><input type="radio" name="besoin" value="une application pour mes clients"><span>Une application pour mes clients</span></label>
+        <label><input type="radio" name="besoin" value=""><span>Autre chose</span></label>
+      </fieldset>
+      <label class="champ"><span>En deux phrases</span>
+        <textarea name="message" rows="3" autocomplete="off" placeholder="Je tiens une boutique et je note les crédits de mes clients dans un cahier…"></textarea></label>
+      <div class="actions">
+        <button class="bouton plein" type="submit">Ouvrir dans WhatsApp</button>
+        <a class="bouton contour" id="par-mail" href="mailto:ppassocle@gmail.com">Envoyer par e-mail</a>
+      </div>
+      <p class="delai">Je réponds sous 24&nbsp;h.</p>
+      <p class="note">Rien n'est envoyé depuis cette page : votre message s'ouvre dans WhatsApp, vous le relisez, puis vous l'envoyez.</p>
+    </form>
+  </div>
+  <footer class="large pied">
+    <button type="button" id="copier" data-mail="ppassocle@gmail.com"><span>ppassocle@gmail.com</span></button>
+    <a href="https://www.linkedin.com/in/pacifiqueassocle">LinkedIn</a>
+    <a href="https://github.com/7Pacifique">GitHub</a>
+    <span>© 2026 Pacifique ASSOCLE</span>
+    <p class="sr" role="status" id="etat-copie"></p>
+  </footer>
+</section>
+</main>
+<script src="site.js" defer></script>
+<script src="lumiere.js" defer></script>
+</body>
+</html>
